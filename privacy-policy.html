@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy – Workout Tracker</title>
+<style>
+  :root {
+    --bg: #0f1013;
+    --surface: #181a20;
+    --border: rgba(255,255,255,0.07);
+    --accent: #f0c040;
+    --text: #f0f0f0;
+    --muted: #636575;
+    --green: #4ade80;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    padding: 32px 20px 64px;
+  }
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--accent);
+    color: #000;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border-radius: 5px;
+    padding: 3px 10px;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-size: clamp(26px, 5vw, 36px);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: var(--text);
+    line-height: 1.2;
+    margin-bottom: 6px;
+  }
+  .meta {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 40px;
+  }
+  .summary-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--green);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 36px;
+  }
+  .summary-box p {
+    font-size: 14px;
+    color: var(--text);
+    opacity: 0.9;
+  }
+  .summary-box strong {
+    color: var(--green);
+  }
+  section {
+    margin-bottom: 34px;
+  }
+  h2 {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  p {
+    color: rgba(240,240,240,0.8);
+    margin-bottom: 10px;
+  }
+  p:last-child { margin-bottom: 0; }
+  ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  ul li {
+    color: rgba(240,240,240,0.8);
+    padding-left: 18px;
+    position: relative;
+  }
+  ul li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--muted);
+  }
+  .no-collect {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 10px;
+  }
+  .no-collect .icon {
+    font-size: 22px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .no-collect p {
+    font-size: 14px;
+    margin: 0;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="badge">Privacy Policy</div>
+  <h1>Workout Tracker</h1>
+  <p class="meta">Last updated: June 2025 &nbsp;·&nbsp; Developer: MikeDevGP</p>
+
+  <div class="summary-box">
+    <p><strong>Short version:</strong> Workout Tracker does not collect, transmit, or share any of your personal data. Everything stays on your device.</p>
+  </div>
+
+  <section>
+    <h2>Overview</h2>
+    <p>Workout Tracker is a personal fitness app for Android. This privacy policy explains what data the app accesses, how it is used, and confirms that no information is ever sent off your device.</p>
+  </section>
+
+  <section>
+    <h2>Data We Do Not Collect</h2>
+    <div class="no-collect">
+      <div class="icon">🚫</div>
+      <p>We do not collect, store remotely, transmit, or share any personal information. The app has no backend server, no analytics, no advertising SDK, and no account system.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Data Stored on Your Device</h2>
+    <p>The following data is stored locally in your device's app storage (via browser localStorage within the app's WebView). It never leaves your device:</p>
+    <ul>
+      <li>Workout history and exercise logs (sets, reps, weight)</li>
+      <li>Progressive overload records per exercise</li>
+      <li>Body stats you enter (weight, height, age, macro targets)</li>
+      <li>App preferences (theme, active profile, notification settings)</li>
+      <li>Custom workout profiles and day configurations</li>
+    </ul>
+    <p style="margin-top:12px;">This data is only accessible within the app. It is deleted when you uninstall the app or clear app data in your Android settings.</p>
+  </section>
+
+  <section>
+    <h2>Health Connect</h2>
+    <p>Workout Tracker optionally integrates with Android Health Connect to read your step count and log exercise sessions. This integration is permission-based and entirely optional:</p>
+    <ul>
+      <li>Step data is read locally to power the daily step goal and walking nudge notification</li>
+      <li>Exercise sessions may be written to Health Connect for use by other health apps</li>
+      <li>Health Connect data is processed on-device only and is never transmitted to us or any third party</li>
+      <li>You can revoke Health Connect permissions at any time in your Android settings</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Notifications</h2>
+    <p>The app uses Android's AlarmManager to schedule local notifications (workout reminders and walking nudges). These are generated entirely on your device — no push notification service or external server is involved.</p>
+  </section>
+
+  <section>
+    <h2>Permissions Used</h2>
+    <ul>
+      <li><strong>POST_NOTIFICATIONS</strong> — to display local workout and step reminders</li>
+      <li><strong>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</strong> — to deliver reminders at the scheduled time</li>
+      <li><strong>RECEIVE_BOOT_COMPLETED</strong> — to restore scheduled alarms after device restart</li>
+      <li><strong>READ_HEALTH_DATA / WRITE_HEALTH_DATA</strong> (Health Connect) — to read steps and log exercise, if you grant access</li>
+      <li><strong>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</strong> — optional, to ensure reliable alarm delivery</li>
+    </ul>
+    <p style="margin-top:12px;">No permission is used to collect or transmit personal data.</p>
+  </section>
+
+  <section>
+    <h2>Third-Party Services</h2>
+    <p>Workout Tracker does not use any third-party analytics, crash reporting, advertising, or tracking services. No third-party SDKs are included.</p>
+  </section>
+
+  <section>
+    <h2>Children's Privacy</h2>
+    <p>This app is not directed at children under 13. We do not knowingly collect data from children.</p>
+  </section>
+
+  <section>
+    <h2>Changes to This Policy</h2>
+    <p>If this policy is updated, the revised version will be published at this URL with an updated date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>This app is an independent personal project. For any privacy-related questions, please open an issue on the <a href="https://github.com/MikeDevGP/Workout" style="color:var(--accent);">GitHub repository</a>.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 MikeDevGP &nbsp;·&nbsp; Workout Tracker &nbsp;·&nbsp; All rights reserved
+  </footer>
+
+</div>
+</body>
+</html>
